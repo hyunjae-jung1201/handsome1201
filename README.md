@@ -36,7 +36,9 @@
 |---|---|---|
 | [`spidercore_project`](https://github.com/handsome1201/spidercore_project) | Ys-NexusCam: NVIDIA DeepStream 기반 다중 카메라 AI 비전 시스템 (YOLOv8, Optical Flow, Geofence) | C++, DeepStream, CUDA, TensorRT |
 | [`dashboard_for_safety`](https://github.com/hyunjae-jung1201/dashboard_for_safety) | 산업 현장 안전 모니터링 풀스택 대시보드 — VLM 기반 이벤트 분석, Safety Score, Daily/Weekly/Monthly 리포트, Alert/EOD Zone 관리, WireGuard VPN 자동 프로비저닝, 실시간 알림(SNS/SQS/SSE) | Next.js, Express, TypeScript, MongoDB, PostgreSQL |
-| `팅크웨어 블랙박스 R&D` | 차량용 블랙박스 임베디드 기기 R&D — IMU 기반 운전자 활동 분류, 얼굴/인체 검출 최적화, 활동인식 모델 재구축 (LODO 검증 92%) | C/C++, Python, scikit-learn, Embedded Linux |
+| `팅크웨어 블랙박스·바디캠 R&D` | 차량용 블랙박스/바디캠 임베디드 R&D — IMU 기반 활동 분류(LODO 92%), 얼굴/인체 검출 최적화, 바디캠 실시간 관제 파이프라인(폰 중계: 셀룰러 UDP → 서버 트랜스코딩 → 웹 시청) | C/C++, Kotlin, Python, Embedded Linux |
+| `건설현장 객체 탐지` | YOLOE 오픈보캐뷸러리 기반 건설현장 객체 세그멘테이션 — 텍스트 프롬프트로 임의 객체 탐지 | Python, YOLOE, Ultralytics |
+| `GuardView (Edge AI 카메라)` | NVIDIA Jetson Orin 기반 건설현장 안전 모니터링 엣지 카메라 — 객체 탐지, 사진 기반 거리 계산 | Jetson Orin, Python, C++ |
 | [`Human_Detection`](https://github.com/handsome1201/Human_Detection) | YOLO 기반 사람 감지 및 얼굴 인식 | Python, YOLOv8 |
 | [`FaceRecognition`](https://github.com/handsome1201/FaceRecognition) | 신경망 기반 남녀 얼굴 분류기 | Jupyter Notebook |
 | [`Girl_or_Boy`](https://github.com/handsome1201/Girl_or_Boy) | 딥러닝 기반 성별 분류 | Jupyter Notebook |
@@ -56,6 +58,15 @@
 | [`SOGRA`](https://github.com/handsome1201/SOGRA) | 웹 프로젝트 | HTML, CSS, JS, PHP |
 | [`realcoding-unit-test`](https://github.com/handsome1201/realcoding-unit-test) | 실전코딩 Unit Test 실습 | JavaScript |
 | [`realcoding-tdd`](https://github.com/handsome1201/realcoding-tdd) | TDD 실습 | JavaScript |
+| `웨딩보드` | 결혼 준비 올인원 웹앱 — 예산/플랜 관리 + AI 비서(브라우저에서 LLM 직접 호출) | JavaScript, Firebase |
+| `MoneyLog` | 개인 가계부 앱·웹 — 달력 중심 지출 관리 (Android → Web 전환) | Kotlin, JavaScript, Firebase |
+| `둘이 가계부` | 커플 공동 돈 관리 웹앱 — 엑셀 업로드 자동 분류, 데이트통장 합산 | JavaScript, Firebase |
+
+#### 🧰 Dev Tools & Automation
+| Project | Description | Tech |
+|---|---|---|
+| [`claude-office`](https://github.com/hyunjae-jung1201/claude-office) | Claude Code 작업 상태를 프로젝트별 3D 사무실로 시각화하는 로컬 대시보드 | JavaScript, Three.js |
+| `standup-bot` | 팀 일일 업무(스탠드업) 자동 수집·요약 Slack 봇 | Python, Slack API |
 
 <br/>
 
